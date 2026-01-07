@@ -1,55 +1,30 @@
+
 import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
     const baseUrl = 'https://www.arkautogarage.com'; // Domain to be updated
-    return [
-        {
-            url: baseUrl,
-            lastModified: new Date(),
-            changeFrequency: 'yearly',
-            priority: 1,
-        },
-        {
-            url: `${baseUrl}/hizmetler`,
-            lastModified: new Date(),
-            changeFrequency: 'monthly',
-            priority: 0.8,
-        },
-        {
-            url: `${baseUrl}/galeri`,
-            lastModified: new Date(),
-            changeFrequency: 'monthly',
-            priority: 0.8,
-        },
-        {
-            url: `${baseUrl}/hakkimizda`,
-            lastModified: new Date(),
-            changeFrequency: 'yearly',
-            priority: 0.5,
-        },
-        {
-            url: `${baseUrl}/iletisim`,
-            lastModified: new Date(),
-            changeFrequency: 'yearly',
-            priority: 0.8,
-        },
-        {
-            url: `${baseUrl}/gizlilik-politikasi`,
-            lastModified: new Date(),
-            changeFrequency: 'yearly',
-            priority: 0.3,
-        },
-        {
-            url: `${baseUrl}/kvkk`,
-            lastModified: new Date(),
-            changeFrequency: 'yearly',
-            priority: 0.3,
-        },
-        {
-            url: `${baseUrl}/kullanim-sartlari`,
-            lastModified: new Date(),
-            changeFrequency: 'yearly',
-            priority: 0.3,
-        },
-    ];
+
+    // Main pages
+    const routes = [
+        '',
+        '/hizmetler',
+        '/galeri',
+        '/hakkimizda',
+        '/iletisim',
+        '/gizlilik-politikasi',
+        '/kvkk',
+        '/kullanim-sartlari',
+    ].map((route) => ({
+        url: `${baseUrl}${route}`,
+        lastModified: new Date(),
+        changeFrequency: 'monthly' as const,
+        priority: route === '' ? 1 : 0.8,
+        // Adding image to sitemap for main pages (example)
+        images: route === '/galeri' ? [
+           'https://images.unsplash.com/photo-1616400619175-5beda3a17896', // Example
+           // Ideally we would fetch these from DB or define them
+        ] : undefined
+    }));
+
+    return routes;
 }

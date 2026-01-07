@@ -14,8 +14,14 @@ const nextConfig: NextConfig = {
         protocol: 'https',
         hostname: 'placehold.co',
       },
+      // Allow Supabase Storage images
+      {
+        protocol: 'https',
+        hostname: '*.supabase.co',
+      },
     ],
     qualities: [75, 90],
+    formats: ['image/webp'], // Ensure WebP is used
   },
   async headers() {
     return [
@@ -48,7 +54,8 @@ const nextConfig: NextConfig = {
           },
           {
             key: 'Content-Security-Policy',
-            value: "default-src 'self'; img-src 'self' https://images.unsplash.com https://placehold.co data:; script-src 'self' 'unsafe-eval' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; frame-src 'self' https://www.google.com https://maps.google.com;"
+            // Added *.supabase.co to img-src
+            value: "default-src 'self'; img-src 'self' https://images.unsplash.com https://placehold.co https://*.supabase.co data: blob:; connect-src 'self' https://*.supabase.co; script-src 'self' 'unsafe-eval' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; frame-src 'self' https://www.google.com https://maps.google.com;"
           }
         ]
       }
