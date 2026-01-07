@@ -1,8 +1,18 @@
-
 import { MetadataRoute } from 'next';
+import { supabase } from '@/lib/supabase';
 
-export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = 'https://www.arkautogarage.com'; // Domain to be updated
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+    const baseUrl = 'https://www.arkautogarage.com';
+
+    // Fetch gallery items for image sitemap
+    const { data: galleryItems } = await supabase
+        .from('gallery_items')
+        .select('before_image_url, after_image_url, title');
+
+    const galleryImages = galleryItems?.flatMap(item => [
+        item.before_image_url,
+        item.after_image_url
+    ]).filter(Boolean) as string[] || [];
 
     // Main pages
     const routes = [
@@ -14,17 +24,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
         '/gizlilik-politikasi',
         '/kvkk',
         '/kullanim-sartlari',
-    ].map((route) => ({
-        url: `${baseUrl}${route}`,
-        lastModified: new Date(),
-        changeFrequency: 'monthly' as const,
-        priority: route === '' ? 1 : 0.8,
-        // Adding image to sitemap for main pages (example)
-        images: route === '/galeri' ? [
-           'https://images.unsplash.com/photo-1616400619175-5beda3a17896', // Example
-           // Ideally we would fetch these from DB or define them
-        ] : undefined
-    }));
+    ].map((route) => {
+        const isGallery = route === '/galeri';
+        return {
+            url: `${baseUrl}${route}`,
+            lastModified: new Date(),
+            changeFrequency: 'monthly' as const,
+            priority: route === '' ? 1 : 0.8,
+            // Attach all gallery images to the gallery page entry
+            // Google recommends up to 1,000 images per page in sitemaps
+            images: isGallery ? galleryImages : undefined
+        };
+    });
 
     return routes;
 }
