@@ -1,0 +1,301 @@
+{
+    "Navigation": {
+        "home": "Ana Sayfa",
+        "services": "Hizmetler",
+        "gallery": "Galeri",
+        "about": "Hakkımızda",
+        "contact": "İletişim",
+        "callNow": "Hemen Ara",
+        "serviceItems": {
+            "boya": "Oto Boya",
+            "kaporta": "Kaporta",
+            "firinBoya": "Fırın Boya",
+            "seramik": "Seramik Kaplama",
+            "pastaCila": "Pasta-Cila"
+        }
+    },
+    "HomePage": {
+        "Hero": {
+            "badge": "İSTANBUL'UN PREMİUM OTO SERVİSİ",
+            "title": "Aracınız İçin <newline></newline> <gold>Mükemmel</gold> Dokunuş",
+            "description": "Fırınlı boya, profesyonel kaporta onarımı ve seramik kaplama ile aracınızı fabrika standartlarına döndürüyoruz.",
+            "ctaServices": "Hizmetlerimizi İncele",
+            "ctaBook": "Randevu Al"
+        },
+        "Services": {
+            "title": "Profesyonel <gold>Çözümlerimiz</gold>",
+            "description": "En son teknoloji ekipmanlar ve uzman kadromuzla aracınızın değerini koruyoruz.",
+            "items": {
+                "otoBoya": {
+                    "title": "Fırınlı Oto Boya",
+                    "description": "Tozsuz ortamda, fabrika standartlarında boyama işlemi. 3 yıl garantili renk ve parlaklık."
+                },
+                "kaporta": {
+                    "title": "Kaporta Onarımı",
+                    "description": "Kaza sonrası hasar gören aracınızın şasi ve kaporta aksamını milimetrik hassasiyetle onarıyoruz."
+                },
+                "koruma": {
+                    "title": "Pasta Cila & Koruma",
+                    "description": "Seramik kaplama ve detaylı temizlik ile aracınızın ilk günkü ışıltısını geri kazanın."
+                }
+            },
+            "ctaAll": "Tüm Hizmetleri Gör"
+        },
+        "WhyUs": {
+            "badge": "NEDEN BİZ?",
+            "title": "Kalite ve Güvenin <newline></newline> <gold>Doğru Adresi</gold>",
+            "description": "20 yılı aşkın tecrübemizle, her marka ve model araca özel çözümler üretiyoruz. Müşteri memnuniyeti bizim için sadece bir hedef değil, standarttır.",
+            "items": {
+                "expert": {
+                    "title": "Uzman Kadro",
+                    "description": "Sertifikalı ve deneyimli teknisyenler."
+                },
+                "tech": {
+                    "title": "Son Teknoloji",
+                    "description": "Alman malı fırın ve şasi robotları."
+                },
+                "guarantee": {
+                    "title": "Garantili İşçilik",
+                    "description": "Yapılan tüm boya işlemlerinde 3 yıl garanti."
+                },
+                "speed": {
+                    "title": "Hızlı Teslimat",
+                    "description": "Söz verdiğimiz zamanda araç teslimi."
+                }
+            },
+            "stats": {
+                "value": "5000+",
+                "label": "Mutlu<newline></newline>Müşteri"
+            }
+        },
+        "Gallery": {
+            "badge": "REFERANSLAR",
+            "title": "Öncesi & <gold>Sonrası</gold>",
+            "cta": "Tüm Galeriyi Gör"
+        },
+        "CTA": {
+            "title": "Aracınızın Değerini Koruyun",
+            "description": "Ücretsiz ekspertiz ve fiyat teklifi için hemen bizimle iletişime geçin. Sigorta hasar işlemlerinizde de yanınızdayız.",
+            "button": "Ücretsiz Teklif Al"
+        }
+    },
+    "Footer": {
+        "brand": "ARK Auto Garage",
+        "description": "Premium oto boya, kaporta ve seramik kaplama hizmetleri.",
+        "quickLinks": "Hızlı Bağlantılar",
+        "links": {
+            "services": "Hizmetlerimiz",
+            "gallery": "Öncesi & Sonrası",
+            "corporate": "Kurumsal",
+            "contact": "İletişim & Randevu"
+        },
+        "contactTitle": "İletişim",
+        "address": "Maslak Oto Sanayi, İstanbul",
+        "whatsapp": "WhatsApp",
+        "legal": {
+            "privacy": "Gizlilik Politikası",
+            "kvkk": "KVKK",
+            "terms": "Kullanım Şartları"
+        },
+        "rights": "© {year} ARK Auto Garage. Tüm hakları saklıdır."
+    },
+    "ServicesPage": {
+        "title": "Hizmetlerimiz",
+        "description": "Aracınızın ihtiyacı olan her şey tek çatı altında. Ustalık, teknoloji ve güven.",
+        "items": {
+            "boya": {
+                "title": "Oto Boya",
+                "description": "Aracınızın boyası zamanla matlaşır. Profesyonel boya ekibimizle aracınızı fabrika standartlarına kavuşturuyoruz.",
+                "features": {
+                    "0": "Bilgisayarlı Renk Tespiti",
+                    "1": "Orijinal Vernik ve Astar",
+                    "2": "3 Yıl Boya Garantisi",
+                    "3": "Profesyonel Ekip"
+                }
+            },
+            "kaporta": {
+                "title": "Kaporta Onarımı",
+                "description": "Kaza sonrası aracınızın şasisinde veya kaportasında oluşan hasarları, fabrika standartlarına uygun şekilde onarıyoruz.",
+                "features": {
+                    "0": "Şasi Robotu ile Milimetrik Düzeltme",
+                    "1": "Orijinal Parça Değişimi",
+                    "2": "Alüminyum ve Çelik Gövde Onarımı",
+                    "3": "Puntalama Teknolojisi"
+                }
+            },
+            "firin-boya": {
+                "title": "Fırın Boya",
+                "description": "60°C sıcaklıkta özel fırınlama kabininde fabrika kalitesinde sonuç veren profesyonel boya tekniği.",
+                "features": {
+                    "0": "60°C Fırınlama",
+                    "1": "Tozsuz Steril Kabin",
+                    "2": "ISO Standartlarında Uygulama",
+                    "3": "Fabrika Kalitesi Sonuç"
+                }
+            },
+            "seramik-kaplama": {
+                "title": "Seramik Kaplama",
+                "description": "Aracınızın boyasını çiziklere, kire ve UV ışınlarına karşı koruyan 9H sertliğinde nano-teknoloji bazlı koruma.",
+                "features": {
+                    "0": "9H Sertlik Derecesi",
+                    "1": "UV Koruma",
+                    "2": "Hidrofobik Yüzey",
+                    "3": "3-5 Yıl Koruma"
+                }
+            },
+            "pasta-cila": {
+                "title": "Pasta Cila",
+                "description": "Hareleri, ince çizikleri gidererek aracınıza showroom parlaklığı kazandırıyoruz.",
+                "features": {
+                    "0": "Hare Giderme",
+                    "1": "Çizik Düzeltme",
+                    "2": "Showroom Parlaklığı",
+                    "3": "Wax/Sealant Koruma"
+                }
+            }
+        },
+        "ctaDetail": "Detayları İncele"
+    },
+    "ServicesDetail": {
+        "notFound": "Hizmet bulunamadı.",
+        "breadcrumbTitle": "HİZMET DETAYI",
+        "whyUs": "Neden Biz?",
+        "processTitle": "İşlem Süreci",
+        "scopeTitle": "Hizmet Kapsamı",
+        "deliveryTitle": "Ortalama Teslim Süresi",
+        "policyTitle": "Garanti & Politika",
+        "areaTitle": "Hizmet Bölgesi",
+        "faqTitle": "Sıkça Sorulan Sorular",
+        "ctaBoxTitle": "Hemen Bizimle İletişime Geçin",
+        "ctaBoxDesc": "Anahtar Teslim Hasar Onarımı İşlemleriniz için Sadece Bir Telefon Uzağınızdayız.",
+        "ctaBoxButton": "Hemen Randevu Al",
+        "ctaBoxPhone": "Bizi Ara",
+        "ctaBook": "Hemen Randevu Al",
+        "ctaCall": "Bizi Ara"
+    },
+    "AboutPage": {
+        "title": "Hakkımızda | ARK Auto Garage - 20 Yıllık Deneyim",
+        "description": "ARK Auto Garage: 2005'ten bu yana profesyonel oto boya, kaporta ve seramik kaplama hizmetleri. Uzman kadro, modern ekipman.",
+        "hero": {
+            "badge": "HAKKIMIZDA",
+            "title": "20 Yıllık",
+            "subtitle": "Ustalık",
+            "desc": "2005 yılından bu yana otomotiv sektöründe hizmet veren ARK Auto Garage, İstanbul'un en güvenilir oto boya ve kaporta merkezlerinden biridir."
+        },
+        "stats": {
+            "exp": "Yıl Deneyim",
+            "happy": "Mutlu Müşteri",
+            "jobs": "Tamamlanan İş",
+            "expert": "Uzman Kadro"
+        },
+        "story": {
+            "year": "Kuruluş Yılı",
+            "title": "Hikayemiz",
+            "p1": "ARK Auto Garage, kurucumuz <bold>Ali Rıza Kaya</bold> tarafından küçük bir atölyede başlayan serüveniyle bugün İstanbul'un önde gelen oto bakım merkezlerinden biri haline gelmiştir.",
+            "p2": "İlk günden bu yana değişmeyen tek şey, <bold>kalite ve dürüstlük</bold> ilkelerimizdir. Her araca kendi aracımız gibi özen gösteriyor, fabrikasyon standartlarında onarımlar gerçekleştiriyoruz.",
+            "p3": "Bugün <bold>15 kişilik uzman kadromuz</bold>, <bold>1500 m² kapalı alanımız</bold> ve en son teknoloji ekipmanlarımızla hizmet vermeye devam ediyoruz."
+        },
+        "values": {
+            "title": "Değerlerimiz",
+            "subtitle": "İş yapış şeklimizi belirleyen temel ilkeler",
+            "items": {
+                "quality": {
+                    "title": "Kalite",
+                    "desc": "Orijinal parça, orijinal boya. Fabrika standartlarından asla taviz vermiyoruz."
+                },
+                "transparency": {
+                    "title": "Şeffaflık",
+                    "desc": "Onarımın her aşamasını sizinle paylaşıyor, sürpriz maliyet çıkarmıyoruz."
+                },
+                "delivery": {
+                    "title": "Zamanında Teslimat",
+                    "desc": "Söz verdiğimiz tarihte, söz verdiğimiz saatte aracınızı teslim ediyoruz."
+                }
+            }
+        },
+        "equipment": {
+            "title": "Ekipmanlarımız",
+            "subtitle": "Son teknoloji ile donatılmış atölyemiz",
+            "items": {
+                "0": "Fırınlı boya kabini (tozsuz ortam)",
+                "1": "Bilgisayarlı renk tespit sistemi",
+                "2": "Şasi düzeltme robotu",
+                "3": "Boyasız göçük düzeltme (PDR) ekipmanları",
+                "4": "Spot kaynak ve puntalama makineleri",
+                "5": "Profesyonel polisaj ve detailing araçları"
+            }
+        },
+        "cta": {
+            "title": "Aracınız İçin En İyisi",
+            "desc": "Hemen iletişime geçin, ücretsiz ekspertiz randevusu alın.",
+            "button": "İletişime Geç"
+        }
+    },
+    "GalleryPage": {
+        "title": "Galeri & Referanslar | ARK Auto Garage",
+        "description": "Oto boya ve kaporta onarım örneklerimiz. Öncesi ve sonrası çalışmaları inceleyin.",
+        "hero": {
+            "title": "Referanslarımız",
+            "desc": "Yaptıklarımız, yapacaklarımızın teminatıdır. Bizi müşterilerimize sorun."
+        }
+    },
+    "ContactPage": {
+        "title": "İletişim | ARK Auto Garage",
+        "description": "ARK Auto Garage iletişim bilgileri. Adres, telefon ve yol tarifi.",
+        "hero": {
+            "badge": "İLETİŞİM",
+            "title": "İletişime Geçin",
+            "titleSuffix": "Bizimle",
+            "desc": "Randevu almak, fiyat teklifi istemek veya sorularınız için bize ulaşın."
+        },
+        "cards": {
+            "phone": {
+                "title": "Telefon",
+                "value": "+90 555 555 55 55"
+            },
+            "whatsapp": {
+                "title": "WhatsApp",
+                "value": "Hemen Yaz"
+            },
+            "email": {
+                "title": "E-Posta",
+                "value": "info@arkautogarage.com"
+            }
+        },
+        "form": {
+            "title": "Mesaj Gönderin",
+            "desc": "Formu doldurun, en kısa sürede sizinle iletişime geçelim.",
+            "nameLabel": "Adınız Soyadınız *",
+            "namePlaceholder": "Örn: Ahmet Yılmaz",
+            "subjectLabel": "Konu *",
+            "subjectPlaceholder": "Seçiniz...",
+            "subjectOptions": {
+                "otoBoya": "Oto Boya",
+                "kaporta": "Kaporta Onarımı",
+                "pdr": "Boyasız Göçük Düzeltme",
+                "pastaCila": "Pasta Cila / Seramik",
+                "sigorta": "Sigorta Hasar",
+                "diger": "Diğer"
+            },
+            "messageLabel": "Mesajınız *",
+            "messagePlaceholder": "Aracınız ve ihtiyacınız hakkında kısa bilgi verin...",
+            "submitButton": "WhatsApp ile Gönder",
+            "note": "Form, mesajınızı WhatsApp üzerinden iletmek için açılacaktır."
+        },
+        "info": {
+            "address": {
+                "title": "Adresimiz",
+                "text": "Maslak Atatürk Oto Sanayi Sitesi<br />2. Kısım 24. Sokak No: 1234<br />Sarıyer / İstanbul"
+            },
+            "hours": {
+                "title": "Çalışma Saatleri",
+                "text": "Pazartesi - Cumartesi: 08:30 - 19:00<br />Pazar: Kapalı"
+            },
+            "directions": "Yol Tarifi Al"
+        },
+        "urgent": {
+            "title": "Acil mi? Hemen Arayın!",
+            "phone": "+90 555 555 55 55"
+        }
+    }
+}
