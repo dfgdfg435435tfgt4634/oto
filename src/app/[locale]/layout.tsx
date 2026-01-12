@@ -29,45 +29,62 @@ export const metadata: Metadata = {
     ],
     apple: '/apple-touch-icon.png',
   },
+  alternates: {
+    languages: {
+      'tr': '/tr',
+      'ar': '/ar',
+    },
+  },
 };
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "AutoBodyShop",
-  "name": "ARK Auto Garage",
-  "image": "https://images.unsplash.com/photo-1616400619175-5beda3a17896",
-  "description": "Profesyonel oto boya, kaporta onarımı ve seramik kaplama merkezi.",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Maslak Atatürk Oto Sanayi 2. Kısım",
-    "addressLocality": "Sarıyer",
-    "addressRegion": "İstanbul",
-    "postalCode": "34398",
-    "addressCountry": "TR"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 41.111162,
-    "longitude": 29.023246
-  },
-  "url": "https://www.arkautogarage.com",
-  "telephone": "+905555555555",
-  "openingHoursSpecification": [
+  "@graph": [
     {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday"
+      "@type": "AutoBodyShop",
+      "name": "ARK Auto Garage",
+      "image": [
+        "https://images.unsplash.com/photo-1616400619175-5beda3a17896"
       ],
-      "opens": "08:30",
-      "closes": "19:00"
+      "description": "Profesyonel oto boya, kaporta onarımı ve seramik kaplama merkezi.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Maslak Atatürk Oto Sanayi 2. Kısım",
+        "addressLocality": "Sarıyer",
+        "addressRegion": "İstanbul",
+        "postalCode": "34398",
+        "addressCountry": "TR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 41.111162,
+        "longitude": 29.023246
+      },
+      "url": "https://www.arkautogarage.com",
+      "telephone": "+905555555555",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "08:30",
+          "closes": "19:00"
+        }
+      ],
+      "priceRange": "$$"
+    },
+    {
+      "@type": "WebSite",
+      "name": "ARK Auto Garage",
+      "url": "https://www.arkautogarage.com"
     }
-  ],
-  "priceRange": "$$"
+  ]
 };
 
 export default async function LocaleLayout({

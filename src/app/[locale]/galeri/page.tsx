@@ -3,8 +3,17 @@ import FadeIn from '@/components/FadeIn';
 import { getTranslations } from 'next-intl/server';
 import { supabase } from '@/lib/supabase';
 
+interface GalleryItem {
+  id: number;
+  created_at: string;
+  title: string;
+  description: string;
+  before_image_url: string;
+  after_image_url: string;
+}
+
 // Helper to fetch data
-async function getGalleryItems() {
+async function getGalleryItems(): Promise<GalleryItem[]> {
     const { data, error } = await supabase
         .from('gallery_items')
         .select('*')
@@ -14,7 +23,7 @@ async function getGalleryItems() {
         console.error('Error fetching gallery items:', error);
         return [];
     }
-    return data || [];
+    return (data as GalleryItem[]) || [];
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
